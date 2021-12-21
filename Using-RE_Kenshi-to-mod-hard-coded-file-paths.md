@@ -15,4 +15,4 @@ Example:
 }
 ```
 Paths are relative to Kenshi's install directory. The modroot command will substitute in the path to the root of a loaded mod. This is potentially useful for Steam mods where the name/path of your mod folder is different to the name of the mod, using `$(modroot \"Your mod name here\")` will substitute the path to your mod without having to know the exact name of it's folder.  
-It's important to note that the keys of the `FileRebinds` dictionary must EXACTLY MATCH the path Kenshi uses when loading the file, including forward slashes vs back slashes.
+It's important to note that the keys of the `FileRebinds` dictionary must EXACTLY MATCH the path Kenshi uses when loading the file, including forward slashes vs back slashes. You can use RE_Kenshi to log [loaded file paths](Finding-file-paths-for-rebinding).
