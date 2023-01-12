@@ -1,5 +1,3 @@
-(This page is for RE_Kenshi 0.2.4 which is currently in prerelease testing - come to the `#community-programs` channel on the Genesis Modding Guild discord for discussion)
-
 Kenshi uses a sound engine called Wwise.  
 With RE_Kenshi, it is possible to replace existing sounds as well as add new ones.  
 This is done by creating a soundbank (.bnk file) with the sound(s) you want to add/replace.  
