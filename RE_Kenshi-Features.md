@@ -46,7 +46,7 @@ Some visual bugs occur in the UI if the player has over 256 characters in a squa
 Compress Kenshi's heightmap (not recommended for SSDs).  
 Kenshi reads the heightmap in a way that causes significant performance issues on HDDs.  
 Enabling this setting can often halve load time on HDDs, but usually causes little to no difference on SSDs, and can hurt performance in some situations.  
-The current implementation caches decoded heightmap values in RAM, which can use up to 500MB of extra RAM to be used.
+The current implementation caches decoded heightmap values in RAM, which can use up to 500MB of extra RAM.
 The "compress heightmap" option must be enabled when installing RE_Kenshi in order to use this setting. The install option is enabled by default when installing to an HDD, and disabled by default when installing to an SSD.
 
 ### Font size bugfix
