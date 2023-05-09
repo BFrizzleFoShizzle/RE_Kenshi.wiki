@@ -46,10 +46,11 @@ Copy your soundbank file to your Kenshi mod's directory. Create a file named "RE
 ```
 {
 	"SoundBanks": [
-		"../../$(modroot \"sound_test\")/New_SoundBank.bnk"
+		"$(modroot \"sound_test\")/New_SoundBank.bnk"
 	]
 }
 ```
 (Proper documentation on the format of this json file is coming, for now, here's an example)
 
-![create_mod_json](https://user-images.githubusercontent.com/3278884/172033133-c77bb23f-48f5-434b-bcd6-3dff5014e634.png)
+![create_mod_json](https://user-images.githubusercontent.com/3278884/237029286-39e661b6-5e03-4ca0-a951-0f1a722c3c48.png)
+
