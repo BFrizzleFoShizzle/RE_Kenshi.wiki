@@ -1,6 +1,7 @@
 # RE_Kenshi Features
 This page contains descriptions for all features in RE_Kenshi 0.2.8
 - [Player Features](#player-features)
+  - [Force save on crash](#force-save-on-crash)
   - [RNG bug fix](#rng-bug-fix)
   - [Custom game speed controls](#custom-game-speed-controls)
   - [Increase max camera height](#increase-max-camera-height)
@@ -15,7 +16,15 @@ This page contains descriptions for all features in RE_Kenshi 0.2.8
   - [Preload heightmap](#preload-heightmap)
   - [Disable font size fix](#disable-font-size-fix)
   - [Game speeds above 1000x](#game-speeds-above-1000x)
+  - [Disable save on crash](#Disable-save-on-crash)
 ## Player Features
+### Force save on crash
+RE_Kenshi's crash handler can attempt to force the game to save when a crash is detected.  
+It is possible for this to fail in some cases, but it should usually generate working save files, allowing you to keep your progress when a crash occurs.
+
+![Emergency save](https://user-images.githubusercontent.com/3278884/237030663-3b087854-9642-44f7-9459-9550e07acb8d.png)
+
+
 ### RNG bug fix
 Fixes a bug in Kenshi's random number generation code.  
 Enabling this causes the following side-effects:
@@ -75,3 +84,5 @@ If you want to enable this, set `"PreloadHeightmap"` to `true` in `RE_Kenshi.ini
 The font size fix can be disabled by setting `"FixFontSize"` to `false` in `RE_Kenshi.ini`
 ### Game speeds above 1000x
 Speeds above 1000x can be added by manually typing them into the UI, but this isn't officially supported
+### Disable save on crash
+To disable the save on crash system, set `"EnableEmergencySaves"` to `false` in `RE_Kenshi.ini`
