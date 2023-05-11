@@ -49,6 +49,8 @@ Supported values:
 * Max. faction size (1-1000)
 * Max. squads (1-1000)
 
+If you drag the slider to 0, these will default back to the value set by mods.
+
 There is unofficial support for setting these to out-of-range values by manually editing RE_Kenshi's config file `RE_Kenshi.ini`  
 Some visual bugs occur in the UI if the player has over 256 characters in a squad, but gameplay seems to work correctly.
 ### Heightmap compression
