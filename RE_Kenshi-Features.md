@@ -13,6 +13,7 @@ This page contains descriptions for all features in RE_Kenshi 0.2.8
   - [File rebinding/mod hard-coded files](#file-rebindingmod-hard-coded-files)
   - [Sound modding](#sound-modding)
 - [Undocumented settings/features](#undocumented-settingsfeatures)
+  - [Performance notes](#performance-notes)
   - [Preload heightmap](#preload-heightmap)
   - [Disable font size fix](#disable-font-size-fix)
   - [Game speeds above 1000x](#game-speeds-above-1000x)
@@ -56,7 +57,7 @@ Some visual bugs occur in the UI if the player has over 256 characters in a squa
 ### Heightmap compression
 Compress Kenshi's heightmap (not recommended for SSDs).  
 Kenshi reads the heightmap in a way that causes significant performance issues on HDDs.  
-Enabling this setting can often halve load time on HDDs, but usually causes little to no difference on SSDs, and can hurt performance in some situations.  
+Enabling this setting can often halve load time on HDDs, but usually causes little to no difference on SSDs, and can hurt performance in some situations (mostly fixed in 0.2.9).  
 The current implementation caches decoded heightmap values in RAM, which can use up to 500MB of extra RAM.
 The "compress heightmap" option must be enabled when installing RE_Kenshi in order to use this setting. The install option is enabled by default when installing to an HDD, and disabled by default when installing to an SSD.
 
@@ -79,6 +80,13 @@ More information can be found here:
 * [(WIP) Using RE_Kenshi to mod sound banks](Using-RE_Kenshi-to-mod-sound-banks)
 
 ## Undocumented settings/features
+### Performance notes
+The following settings negatively impact performance and should be left off unless you are actively using them:
+
+`Log file I/O`  
+`Log audio IDs/events/switches/states`  
+Viewing the Debug Log tab (I recommend staying on "Settings" or closing the window)  
+On some high-end SSDs, the compressed heightmap can hurt performance vs vanilla, but this is largely fixed in 0.2.9 onwards
 ### Preload heightmap
 If heightmap compression is enabled, this forces the entire heightmap to be loaded + decompressed into RAM when the game starts. This isn't well-tested and it is recommended to keep this disabled.  
 If you want to enable this, set `"PreloadHeightmap"` to `true` in `RE_Kenshi.ini`
