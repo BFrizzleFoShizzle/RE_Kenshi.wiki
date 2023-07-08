@@ -3,7 +3,8 @@ With RE_Kenshi, it is possible to replace existing sounds as well as add new one
 This is done by creating a soundbank (.bnk file) with the sound(s) you want to add/replace.  
 Important note: Kenshi appears to require 44.1khz files. For best results, use  44.1khz .wav files.
 
-Download and install Wwise 2014.1.6 here: (offline setup seems to work better)  https://www.audiokinetic.com/downloads/previous/?id=2014.1.6_5318
+Download and install Wwise 2014.1.3 here:  
+https://wiki.totalwar.com/w/Wwise_-_Audio_Modding
 
 Open Wwise and create a new project.
 
