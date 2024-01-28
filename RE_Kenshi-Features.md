@@ -51,7 +51,7 @@ Supported values:
 * Max. squads (1-1000)
 
 If you drag the slider to 0, these will default back to the value set by mods.  
-You must check the box next to the slider to enable the setting override Leaving this unchecked will default back to the value set by mods.  
+You also need to check the tick box next to the slider to enable the setting override. Leaving this unchecked will default back to the value set by mods.  
 
 There is unofficial support for setting these to out-of-range values by manually editing RE_Kenshi's config file `RE_Kenshi.ini`  
 Some visual bugs occur in the UI if the player has over 256 characters in a squad, but gameplay seems to work correctly.
