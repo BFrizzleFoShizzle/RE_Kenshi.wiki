@@ -1,5 +1,5 @@
 # RE_Kenshi Features
-This page contains descriptions for all features in RE_Kenshi 0.2.10
+This page contains descriptions for all features in RE_Kenshi 0.2.11
 - [Player Features](#player-features)
   - [Force save on crash](#force-save-on-crash)
   - [RNG bug fix](#rng-bug-fix)
@@ -50,7 +50,8 @@ Supported values:
 * Max. faction size (1-1000)
 * Max. squads (1-1000)
 
-If you drag the slider to 0, these will default back to the value set by mods.
+If you drag the slider to 0, these will default back to the value set by mods.  
+You must check the box next to the slider to enable the setting override Leaving this unchecked will default back to the value set by mods.  
 
 There is unofficial support for setting these to out-of-range values by manually editing RE_Kenshi's config file `RE_Kenshi.ini`  
 Some visual bugs occur in the UI if the player has over 256 characters in a squad, but gameplay seems to work correctly.
