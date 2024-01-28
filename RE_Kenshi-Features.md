@@ -7,7 +7,7 @@ This page contains descriptions for all features in RE_Kenshi 0.2.10
   - [Increase max camera height](#increase-max-camera-height)
   - [Shader cache](#shader-cache)
   - [Change mod-controlled values in-game](#change-mod-controlled-values-in-game)
-  - [Heightmap compression](#heightmap-compression)
+  - [Heightmap optimization](#heightmap-optimization)
   - [Font size bugfix](#font-size-bugfix)
 - [Modder Features](#modder-features)
   - [File rebinding/mod hard-coded files](#file-rebindingmod-hard-coded-files)
@@ -54,12 +54,19 @@ If you drag the slider to 0, these will default back to the value set by mods.
 
 There is unofficial support for setting these to out-of-range values by manually editing RE_Kenshi's config file `RE_Kenshi.ini`  
 Some visual bugs occur in the UI if the player has over 256 characters in a squad, but gameplay seems to work correctly.
-### Heightmap compression
-Compress Kenshi's heightmap.  
-Kenshi reads the heightmap in a way that causes significant performance issues on HDDs.  
-Enabling this setting can often halve load time on HDDs, but usually causes little to no difference on SSDs, and can hurt performance in some situations (mostly fixed in 0.2.9).  
-The current implementation caches decoded heightmap values in RAM, which can use up to 500MB of extra RAM.  
-The "compress heightmap" option must be enabled when installing RE_Kenshi in order to use this setting. The install option is enabled by default when installing to an HDD, and disabled by default when installing to an SSD.
+### Heightmap optimization
+Kenshi reads the heightmap in an inefficient way that causes measurable performance issues, particularly on HDDs.  
+There are two options for optimizing the heightmap loader:
+1) **Compressed heightmap (recommended for HDDs)**  
+Enabling this setting can often halve load time on HDDs, but usually causes little to no difference on SSDs.  
+The "compress heightmap" option must be enabled when installing RE_Kenshi in order to use this setting. The install option is enabled by default when installing to an HDD, and disabled by default when installing to an SSD.  
+The current implementation caches decoded heightmap values in RAM, which can use up to 500MB of extra RAM. 
+
+2) **Fast uncompressed heightmap (recommended for SSDs)**  
+This uses a different method of reading the vanilla .TIF heightmap file designed to outperform the vanilla implementation on SSDs. For HDDs, it will still outperform vanilla but won't be as fast as the compressed heightmap.  
+Because the fast uncompressed heightmap uses the vanilla .TIF file, it should work regardless of what setting you installed RE_Kenshi with.
+
+The first time RE_Kenshi is run, it will attempt to automatically select the "highest performance" option based on the type of drive you're loading the game from.
 
 ### Font size bugfix
 Fix Kenshi's font size bug, which prevents the font size setting from being applied correctly when the game starts.  
