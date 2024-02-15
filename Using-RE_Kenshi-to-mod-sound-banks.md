@@ -6,6 +6,15 @@ Important note: Kenshi appears to require 44.1khz files. For best results, use  
 Download and install Wwise 2014.1.3 here:  
 https://wiki.totalwar.com/w/Wwise_-_Audio_Modding
 
+In RE_Kenshi's menu, open the DEBUG LOG tab and enable logging of audio IDs/events/etc.
+
+![image](https://github.com/BFrizzleFoShizzle/RE_Kenshi/assets/3278884/827dde05-cdf5-4305-ab40-c874d0a2d680)
+
+Audio event names/etc will now be printed to the DEBUG LOG the first time they are used. Use this to find the name of the audio event you wish to change.  
+Note: this negatively impacts performance, so only leave this enabled while you're using it.
+
+![image](https://github.com/BFrizzleFoShizzle/RE_Kenshi/assets/3278884/69f9f4cf-6ccf-4e6a-a5ba-8c55178eb6d3)
+
 Open Wwise and create a new project.
 
 ![new_project](https://user-images.githubusercontent.com/3278884/172032510-7f6249b9-2f51-4cbe-ab42-63c5355de6ba.png)
