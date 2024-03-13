@@ -32,7 +32,9 @@ Enabling this causes the following side-effects:
 
 Randomized recruits will actually be random  
 Randomized item spawns will actually be random  
-Some foliage spawns will be randomized
+Some foliage spawns will be randomized  
+Building parts will be randomized  
+
 ### Custom game speed controls
 Set the game to any speed (up to 1000x, also supports slow-motion/speeds under 1x)
 
