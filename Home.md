@@ -1,5 +1,5 @@
 ### Welcome to the RE_Kenshi wiki!  
-If you want to help with testing, prerelease builds can be found on the `#community-programs` channel of the [Genesis Modding Guild discord](https://discord.com/invite/genesisd)
+If you want to help with testing, prerelease builds can be found on the `#programming` channel of the [Genesis Modding Guild discord](https://discord.com/invite/g7F6aHw)
 
 ### Bugs
 To report **<ins>installer bugs</ins>**, PLEASE contact me **<ins>via Discord</ins>** (contact info in the readme). The error reports RE_Kenshi's installer generates don't have enough information for me to track down the root cause of installer issues.
