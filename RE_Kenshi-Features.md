@@ -1,5 +1,5 @@
 # RE_Kenshi Features
-This page contains descriptions for all features in RE_Kenshi 0.2.11
+This page contains descriptions for all features in RE_Kenshi 0.2.13
 - [Player Features](#player-features)
   - [Force save on crash](#force-save-on-crash)
   - [RNG bug fix](#rng-bug-fix)
@@ -18,6 +18,7 @@ This page contains descriptions for all features in RE_Kenshi 0.2.11
   - [Disable font size fix](#disable-font-size-fix)
   - [Game speeds above 1000x](#game-speeds-above-1000x)
   - [Disable save on crash](#Disable-save-on-crash)
+  - [Disable hash check](#Disable-hash-check)
 ## Player Features
 ### Force save on crash
 RE_Kenshi's crash handler can attempt to force the game to save when a crash is detected.  
@@ -106,3 +107,8 @@ The font size fix can be disabled by setting `"FixFontSize"` to `false` in `RE_K
 Speeds above 1000x can be added by manually typing them into the UI, but this isn't officially supported
 ### Disable save on crash
 To disable the save on crash system, set `"EnableEmergencySaves"` to `false` in `RE_Kenshi.ini`
+### Disable hash check
+If you are using a modified version of Kenshi's executable, you can disable RE_Kenshi's hash check to stop it from disabling itself. This makes RE_Kenshi compatible with hard-coded mods such as the "LVL 200 Max" mod on Nexus.  
+Note: disabling the hash check WILL NOT allow RE_Kenshi to work on unsupported versions, it will only fix modified copies of SUPPORTED versions.  
+To disable the hash check, set `"IgnoreHash"` to `true` in `RE_Kenshi.ini`  
+EXTRA WARNING: Enabling this may cause crashes after updating Kenshi from a supported version to an unsupported version. If this occurs, set `"IgnoreHash"` back to `false`.
