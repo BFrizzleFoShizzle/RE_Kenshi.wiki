@@ -19,6 +19,7 @@ This page contains descriptions for all features in RE_Kenshi 0.2.13
   - [Game speeds above 1000x](#game-speeds-above-1000x)
   - [Disable save on crash](#Disable-save-on-crash)
   - [Disable hash check](#Disable-hash-check)
+  - [Disable update checker](#Disable-update-checker)
 ## Player Features
 ### Force save on crash
 RE_Kenshi's crash handler can attempt to force the game to save when a crash is detected.  
@@ -112,3 +113,5 @@ If you are using a modified version of Kenshi's executable, you can disable RE_K
 Note: disabling the hash check WILL NOT allow RE_Kenshi to work on unsupported versions, it will only fix modified copies of SUPPORTED versions.  
 To disable the hash check, set `"IgnoreHash"` to `true` in `RE_Kenshi.ini`  
 EXTRA WARNING: Enabling this may cause crashes after updating Kenshi from a supported version to an unsupported version. If this occurs, set `"IgnoreHash"` back to `false`.
+### Disable update checker
+To disable the version/update checker, set `"CheckUpdates"` to `false` in `RE_Kenshi.ini`
