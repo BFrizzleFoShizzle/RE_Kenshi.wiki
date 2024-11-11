@@ -8,18 +8,19 @@ This page contains descriptions for all features in RE_Kenshi 0.2.13
   - [Shader cache](#shader-cache)
   - [Change mod-controlled values in-game](#change-mod-controlled-values-in-game)
   - [Heightmap optimization](#heightmap-optimization)
-  - [Font size bugfix](#font-size-bugfix)
+  - [Fix mod list scroll](#Fix-mod-list-scroll)
 - [Modder Features](#modder-features)
   - [File rebinding/mod hard-coded files](#file-rebindingmod-hard-coded-files)
   - [Sound modding](#sound-modding)
 - [Undocumented settings/features](#undocumented-settingsfeatures)
   - [Performance notes](#performance-notes)
   - [Preload heightmap](#preload-heightmap)
-  - [Disable font size fix](#disable-font-size-fix)
   - [Game speeds above 1000x](#game-speeds-above-1000x)
   - [Disable save on crash](#Disable-save-on-crash)
   - [Disable hash check](#Disable-hash-check)
   - [Disable update checker](#Disable-update-checker)
+  - [Disable mod list scroll fix](#Disable-mod-list-scroll-fix)
+
 ## Player Features
 ### Force save on crash
 RE_Kenshi's crash handler can attempt to force the game to save when a crash is detected.  
@@ -34,8 +35,6 @@ Enabling this causes the following side-effects:
 
 Randomized recruits will actually be random  
 Randomized item spawns will actually be random  
-Some foliage spawns will be randomized  
-Building parts will be randomized  
 
 ### Custom game speed controls
 Set the game to any speed (up to 1000x, also supports slow-motion/speeds under 1x)
@@ -73,9 +72,8 @@ Because the fast uncompressed heightmap uses the vanilla .TIF file, it should wo
 
 The first time RE_Kenshi is run, it will attempt to automatically select the "highest performance" option based on the type of drive you're loading the game from.
 
-### Font size bugfix
-Fix Kenshi's font size bug, which prevents the font size setting from being applied correctly when the game starts.  
-This feature is only supported on Steam 1.0.55 and GOG 1.0.59 as the bug was fixed in 1.0.60.
+### Fix mod list scroll
+Stops Kenshi from scrolling to the top of the mod list every time you enable/disable/rearrange mods.
 
 ## Modder Features
 ### File rebinding/mod hard-coded files
@@ -102,8 +100,6 @@ On some high-end SSDs, the compressed heightmap can hurt performance vs vanilla,
 ### Preload heightmap
 If heightmap compression is enabled, this forces the entire heightmap to be loaded + decompressed into RAM when the game starts. This isn't well-tested and it is recommended to keep this disabled.  
 If you want to enable this, set `"PreloadHeightmap"` to `true` in `RE_Kenshi.ini`
-### Disable font size fix
-The font size fix can be disabled by setting `"FixFontSize"` to `false` in `RE_Kenshi.ini`
 ### Game speeds above 1000x
 Speeds above 1000x can be added by manually typing them into the UI, but this isn't officially supported
 ### Disable save on crash
@@ -115,3 +111,5 @@ To disable the hash check, set `"IgnoreHash"` to `true` in `RE_Kenshi.ini`
 EXTRA WARNING: Enabling this may cause crashes after updating Kenshi from a supported version to an unsupported version. If this occurs, set `"IgnoreHash"` back to `false`.
 ### Disable update checker
 To disable the version/update checker, set `"CheckUpdates"` to `false` in `RE_Kenshi.ini`
+### Disable mod list scroll fix
+To revert Kenshi's mod list behaviour back to vanilla, set `"FixModListScroll"` to `false` in `RE_Kenshi.ini`
