@@ -10,6 +10,7 @@ This page contains descriptions for all features in RE_Kenshi 0.2.13
   - [Heightmap optimization](#heightmap-optimization)
   - [Fix mod list scroll](#Fix-mod-list-scroll)
 - [Modder Features](#modder-features)
+  - [Mod JSON schema](https://github.com/BFrizzleFoShizzle/RE_Kenshi/blob/0.2.12_fork/mod-config.schema.json)
   - [File rebinding/mod hard-coded files](#file-rebindingmod-hard-coded-files)
   - [Sound modding](#sound-modding)
 - [Undocumented settings/features](#undocumented-settingsfeatures)
@@ -76,6 +77,8 @@ The first time RE_Kenshi is run, it will attempt to automatically select the "hi
 Stops Kenshi from scrolling to the top of the mod list every time you enable/disable/rearrange mods.
 
 ## Modder Features
+### A JSON schema for `RE_Kenshi.json` mod config files can be found [here](https://github.com/BFrizzleFoShizzle/RE_Kenshi/blob/0.2.12_fork/mod-config.schema.json).
+
 ### File rebinding/mod hard-coded files
 The file rebinding system can be used to redirect file paths from one location to another. This can be used, for example, to redirect a hard-coded file path in Kenshi's install directory to a path in a mod's directory.  
 Tutorials and documentation for this feature can be found on the following pages:
