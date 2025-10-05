@@ -9,6 +9,8 @@ This page contains descriptions for all features in RE_Kenshi 0.2.13
   - [Change mod-controlled values in-game](#change-mod-controlled-values-in-game)
   - [Heightmap optimization](#heightmap-optimization)
   - [Fix mod list scroll](#Fix-mod-list-scroll)
+  - [Skip unused mipmap reads](#Skip-unused-mipmap-reads)
+  - [PhysX collider cache](#PhysX-collider-cache)
 - [Modder Features](#modder-features)
   - [Mod JSON schema](https://github.com/BFrizzleFoShizzle/RE_Kenshi/blob/0.2.12_fork/mod-config.schema.json)
   - [File rebinding/mod hard-coded files](#file-rebindingmod-hard-coded-files)
@@ -21,6 +23,8 @@ This page contains descriptions for all features in RE_Kenshi 0.2.13
   - [Disable hash check](#Disable-hash-check)
   - [Disable update checker](#Disable-update-checker)
   - [Disable mod list scroll fix](#Disable-mod-list-scroll-fix)
+  - [Disable skip reading unused mipmaps](#Disable-skip-reading-unused-mipmaps)
+  - [Disable PhysX collider cache](#Disable-PhysX-collider-cache)
 
 ## Player Features
 ### Force save on crash
@@ -76,6 +80,12 @@ The first time RE_Kenshi is run, it will attempt to automatically select the "hi
 ### Fix mod list scroll
 Stops Kenshi from scrolling to the top of the mod list every time you enable/disable/rearrange mods.
 
+### Skip unused mipmap reads
+Stops Kenshi from reading parts of texture files that aren't used. This improves load times when texture quality is below maximum. The setting for this also includes bugfixes for some BC7 texures.
+
+### PhysX collider cache
+Improves load times by stopping Kenshi from loading the same collider multiple times. This setting reduces both file loads and CPU usage as loading colliders is quite CPU-intensive.
+
 ## Modder Features
 ### A JSON schema for `RE_Kenshi.json` mod config files can be found [here](https://github.com/BFrizzleFoShizzle/RE_Kenshi/blob/0.2.12_fork/mod-config.schema.json).
 
@@ -116,3 +126,7 @@ EXTRA WARNING: Enabling this may cause crashes after updating Kenshi from a supp
 To disable the version/update checker, set `"CheckUpdates"` to `false` in `RE_Kenshi.ini`
 ### Disable mod list scroll fix
 To revert Kenshi's mod list behaviour back to vanilla, set `"FixModListScroll"` to `false` in `RE_Kenshi.ini`
+### Disable skip reading unused mipmaps
+To disable skipping the reading of unused mipmaps, set `"SkipUnusedMipReads"` to `false` in `RE_Kenshi.ini`
+### Disable PhysX collider cache
+To disable caching of PhysX colliders, set `"CachePhysXColliders"` to `false` in `RE_Kenshi.ini`
