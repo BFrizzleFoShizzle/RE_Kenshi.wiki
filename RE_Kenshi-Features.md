@@ -1,5 +1,5 @@
 # RE_Kenshi Features
-This page contains descriptions for all features in RE_Kenshi 0.2.13
+This page contains descriptions for all features in RE_Kenshi 0.2.18
 - [Player Features](#player-features)
   - [Force save on crash](#force-save-on-crash)
   - [RNG bug fix](#rng-bug-fix)
