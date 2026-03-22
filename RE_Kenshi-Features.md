@@ -9,6 +9,7 @@ This page contains descriptions for all features in RE_Kenshi 0.2.18
   - [Change mod-controlled values in-game](#change-mod-controlled-values-in-game)
   - [Heightmap optimization](#heightmap-optimization)
   - [Fix mod list scroll](#Fix-mod-list-scroll)
+  - [Skip splash screens](#Skip-splash-screens)
   - [Skip unused mipmap reads](#Skip-unused-mipmap-reads)
   - [PhysX collider cache](#PhysX-collider-cache)
 - [Modder Features](#modder-features)
@@ -79,6 +80,9 @@ The first time RE_Kenshi is run, it will attempt to automatically select the "hi
 
 ### Fix mod list scroll
 Stops Kenshi from scrolling to the top of the mod list every time you enable/disable/rearrange mods.
+
+### Skip splash screens
+Skips the intro splash screens on the load to the main menu. Enabling this reduces the load time to the main menu by 8 seconds on my machine.
 
 ### Skip unused mipmap reads
 Stops Kenshi from reading parts of texture files that aren't used. This improves load times when texture quality is below maximum. The setting for this also includes bugfixes for some BC7 texures.
